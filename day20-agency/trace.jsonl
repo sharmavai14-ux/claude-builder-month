@@ -1,0 +1,40 @@
+{"run": "2026-11-28 12:58:46", "label": "strategist: plan", "model": "claude-opus-5-5", "start": 0.0, "seconds": 14.06, "tokens_in": 686, "tokens_out": 1266, "cost": 0.028064, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "instagram writer: #1", "model": "claude-haiku-5-5", "start": 14.08, "seconds": 1.49, "tokens_in": 547, "tokens_out": 211, "cost": 0.00016, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "instagram writer: #3", "model": "claude-haiku-5-5", "start": 14.08, "seconds": 3.3, "tokens_in": 556, "tokens_out": 792, "cost": 0.000452, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "email writer: #5", "model": "claude-haiku-5-5", "start": 14.08, "seconds": 4.24, "tokens_in": 628, "tokens_out": 833, "cost": 0.000479, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "instagram writer: #2", "model": "claude-haiku-5-5", "start": 14.08, "seconds": 5.1, "tokens_in": 543, "tokens_out": 810, "cost": 0.000459, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #3 round 1", "model": "claude-opus-5-5", "start": 17.38, "seconds": 6.75, "tokens_in": 846, "tokens_out": 746, "cost": 0.018304, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #5 round 1", "model": "claude-opus-5-5", "start": 18.35, "seconds": 7.21, "tokens_in": 935, "tokens_out": 756, "cost": 0.01886, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #1 round 1", "model": "claude-opus-5-5", "start": 15.57, "seconds": 10.94, "tokens_in": 911, "tokens_out": 1090, "cost": 0.025444, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "blog writer: #4", "model": "claude-opus-5-5", "start": 14.08, "seconds": 12.44, "tokens_in": 641, "tokens_out": 1027, "cost": 0.023104, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #2 round 1", "model": "claude-opus-5-5", "start": 19.17, "seconds": 7.67, "tokens_in": 869, "tokens_out": 805, "cost": 0.019576, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "instagram writer: #3 rewrite 1", "model": "claude-haiku-5-5", "start": 24.13, "seconds": 3.84, "tokens_in": 882, "tokens_out": 798, "cost": 0.000487, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "email writer: #5 rewrite 1", "model": "claude-haiku-5-5", "start": 25.57, "seconds": 3.61, "tokens_in": 1053, "tokens_out": 890, "cost": 0.00055, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "instagram writer: #2 rewrite 1", "model": "claude-haiku-5-5", "start": 26.84, "seconds": 2.69, "tokens_in": 905, "tokens_out": 624, "cost": 0.000403, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #2 round 2", "model": "claude-opus-5-5", "start": 29.58, "seconds": 4.46, "tokens_in": 868, "tokens_out": 399, "cost": 0.011452, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #5 round 2", "model": "claude-opus-5-5", "start": 29.18, "seconds": 4.9, "tokens_in": 926, "tokens_out": 482, "cost": 0.013344, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #3 round 2", "model": "claude-opus-5-5", "start": 27.97, "seconds": 10.11, "tokens_in": 877, "tokens_out": 980, "cost": 0.023108, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #4 round 1", "model": "claude-opus-5-5", "start": 26.52, "seconds": 14.39, "tokens_in": 1419, "tokens_out": 1633, "cost": 0.038336, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "instagram writer: #3 rewrite 2", "model": "claude-haiku-5-5", "start": 38.09, "seconds": 3.83, "tokens_in": 917, "tokens_out": 970, "cost": 0.000577, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "blog writer: #4 rewrite 1", "model": "claude-opus-5-5", "start": 40.91, "seconds": 8.01, "tokens_in": 1638, "tokens_out": 1041, "cost": 0.027372, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #3 round 3", "model": "claude-opus-5-5", "start": 41.93, "seconds": 7.39, "tokens_in": 887, "tokens_out": 714, "cost": 0.017828, "status": "ok"}
+{"run": "2026-11-28 12:58:46", "label": "editor: #4 round 2", "model": "claude-opus-5-5", "start": 48.92, "seconds": 11.99, "tokens_in": 1411, "tokens_out": 1356, "cost": 0.032764, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "strategist: plan", "model": "claude-opus-5-5", "start": 0.0, "seconds": 13.82, "tokens_in": 735, "tokens_out": 1285, "cost": 0.02864, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "instagram writer: #1", "model": "claude-haiku-5-5", "start": 13.82, "seconds": 3.73, "tokens_in": 631, "tokens_out": 894, "cost": 0.00051, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "email writer: #5", "model": "claude-haiku-5-5", "start": 13.82, "seconds": 3.89, "tokens_in": 674, "tokens_out": 730, "cost": 0.000432, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "instagram writer: #3", "model": "claude-haiku-5-5", "start": 13.82, "seconds": 4.53, "tokens_in": 598, "tokens_out": 757, "cost": 0.000438, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "instagram writer: #2", "model": "claude-haiku-5-5", "start": 13.82, "seconds": 4.7, "tokens_in": 586, "tokens_out": 1091, "cost": 0.000604, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #1 round 1", "model": "claude-opus-5-5", "start": 17.55, "seconds": 6.34, "tokens_in": 917, "tokens_out": 619, "cost": 0.016048, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "blog writer: #4", "model": "claude-opus-5-5", "start": 13.82, "seconds": 11.34, "tokens_in": 689, "tokens_out": 896, "cost": 0.020676, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #5 round 1", "model": "claude-opus-5-5", "start": 17.72, "seconds": 7.56, "tokens_in": 1017, "tokens_out": 836, "cost": 0.020788, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #3 round 1", "model": "claude-opus-5-5", "start": 18.36, "seconds": 8.23, "tokens_in": 938, "tokens_out": 868, "cost": 0.021112, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #2 round 1", "model": "claude-opus-5-5", "start": 18.53, "seconds": 8.23, "tokens_in": 942, "tokens_out": 945, "cost": 0.022668, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "email writer: #5 rewrite 1", "model": "claude-haiku-5-5", "start": 25.28, "seconds": 2.87, "tokens_in": 1130, "tokens_out": 751, "cost": 0.000489, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "instagram writer: #3 rewrite 1", "model": "claude-haiku-5-5", "start": 26.6, "seconds": 3.91, "tokens_in": 953, "tokens_out": 1037, "cost": 0.000614, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "instagram writer: #2 rewrite 1", "model": "claude-haiku-5-5", "start": 26.77, "seconds": 4.09, "tokens_in": 981, "tokens_out": 934, "cost": 0.000565, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #5 round 2", "model": "claude-opus-5-5", "start": 28.15, "seconds": 5.23, "tokens_in": 1011, "tokens_out": 540, "cost": 0.014844, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #4 round 1", "model": "claude-opus-5-5", "start": 25.18, "seconds": 12.08, "tokens_in": 1427, "tokens_out": 1395, "cost": 0.033608, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #2 round 2", "model": "claude-opus-5-5", "start": 30.86, "seconds": 7.82, "tokens_in": 923, "tokens_out": 818, "cost": 0.020052, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #3 round 2", "model": "claude-opus-5-5", "start": 30.51, "seconds": 8.39, "tokens_in": 952, "tokens_out": 871, "cost": 0.021228, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "blog writer: #4 rewrite 1", "model": "claude-opus-5-5", "start": 37.26, "seconds": 5.26, "tokens_in": 1533, "tokens_out": 727, "cost": 0.020672, "status": "ok"}
+{"run": "2026-11-28 17:11:35", "label": "editor: #4 round 2", "model": "claude-opus-5-5", "start": 42.52, "seconds": 8.25, "tokens_in": 1428, "tokens_out": 856, "cost": 0.022832, "status": "ok"}

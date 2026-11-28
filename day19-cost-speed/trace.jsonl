@@ -1,0 +1,12 @@
+{"run": "2026-11-19 19:15:57", "label": "write: avocado toast", "model": "claude-opus-5-5", "start": 0.0, "seconds": 2.34, "tokens_in": 53, "tokens_out": 81, "cost": 0.001832, "status": "ok"}
+{"run": "2026-11-19 19:15:57", "label": "write: banana pancakes", "model": "claude-opus-5-5", "start": 0.0, "seconds": 2.34, "tokens_in": 54, "tokens_out": 81, "cost": 0.001836, "status": "ok"}
+{"run": "2026-11-19 19:15:57", "label": "write: masala omelette", "model": "claude-opus-5-5", "start": 0.0, "seconds": 2.65, "tokens_in": 53, "tokens_out": 100, "cost": 0.002212, "status": "ok"}
+{"run": "2026-11-19 19:15:57", "label": "check all three", "model": "claude-opus-5-5", "start": 2.66, "seconds": 5.0, "tokens_in": 301, "tokens_out": 468, "cost": 0.010564, "status": "ok"}
+{"run": "2026-11-19 19:16:48", "label": "write: masala omelette", "model": "claude-haiku-5-5", "start": 0.0, "seconds": 1.35, "tokens_in": 53, "tokens_out": 83, "cost": 4.7e-05, "status": "ok"}
+{"run": "2026-11-19 19:16:48", "label": "write: banana pancakes", "model": "claude-haiku-5-5", "start": 0.0, "seconds": 1.36, "tokens_in": 54, "tokens_out": 68, "cost": 3.9e-05, "status": "ok"}
+{"run": "2026-11-19 19:16:48", "label": "write: avocado toast", "model": "claude-haiku-5-5", "start": 0.0, "seconds": 1.38, "tokens_in": 53, "tokens_out": 85, "cost": 4.8e-05, "status": "ok"}
+{"run": "2026-11-19 19:16:48", "label": "check all three", "model": "claude-opus-5-5", "start": 1.38, "seconds": 5.66, "tokens_in": 290, "tokens_out": 526, "cost": 0.01168, "status": "ok"}
+{"run": "2026-11-19 19:17:12", "label": "write: banana pancakes", "model": "claude-opus-5-5", "start": 0.0, "seconds": 2.27, "tokens_in": 54, "tokens_out": 89, "cost": 0.001996, "status": "ok"}
+{"run": "2026-11-19 19:17:12", "label": "write: avocado toast", "model": "claude-opus-5-5", "start": 0.0, "seconds": 2.27, "tokens_in": 53, "tokens_out": 75, "cost": 0.001712, "status": "ok"}
+{"run": "2026-11-19 19:17:12", "label": "write: masala omelette", "model": "claude-opus-5-5", "start": 0.0, "seconds": 2.27, "tokens_in": 53, "tokens_out": 97, "cost": 0.002152, "status": "ok"}
+{"run": "2026-11-19 19:17:12", "label": "check all three", "model": "claude-opus-5-5", "start": 2.27, "seconds": 3.68, "tokens_in": 315, "tokens_out": 338, "cost": 0.00802, "status": "ok"}

@@ -1,0 +1,55 @@
+<html><head><meta charset='utf-8'><title>Trace viewer</title><style>
+body{font-family:sans-serif;margin:24px;color:#222}
+table{border-collapse:collapse;margin-bottom:32px;width:100%}
+td,th{white-space:nowrap;padding:4px 8px;border-bottom:1px solid #ddd;text-align:left;font-size:14px}
+.track{position:relative;height:18px;background:#f3f3f3;width:400px}
+.bar{position:absolute;height:18px;border-radius:4px}
+.ok{background:#4a8fe7}.error{background:#e05252}.skipped{background:#aaa}
+</style></head><body><h1>Trace viewer</h1>
+<h2>Run 2026-11-28 12:58:46</h2><p>Total cost <b>$0.3011</b>. Wall time <b>60.9s</b>, but calls added up to 148.4s (the difference is time saved by running calls in parallel).</p>
+<table><tr><th>Call</th><th>Model</th><th>Timeline</th><th>Time</th><th>Tokens in / out</th><th>Cost</th><th>Status</th></tr>
+<tr><td>strategist: plan</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:0px;width:92px'></div></div></td><td>14.1s</td><td>686 / 1266</td><td>$0.0281</td><td>ok</td></tr>
+<tr><td>instagram writer: #1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:92px;width:10px'></div></div></td><td>1.5s</td><td>547 / 211</td><td>$0.0002</td><td>ok</td></tr>
+<tr><td>instagram writer: #3</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:92px;width:22px'></div></div></td><td>3.3s</td><td>556 / 792</td><td>$0.0005</td><td>ok</td></tr>
+<tr><td>email writer: #5</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:92px;width:28px'></div></div></td><td>4.2s</td><td>628 / 833</td><td>$0.0005</td><td>ok</td></tr>
+<tr><td>instagram writer: #2</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:92px;width:33px'></div></div></td><td>5.1s</td><td>543 / 810</td><td>$0.0005</td><td>ok</td></tr>
+<tr><td>editor: #3 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:114px;width:44px'></div></div></td><td>6.8s</td><td>846 / 746</td><td>$0.0183</td><td>ok</td></tr>
+<tr><td>editor: #5 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:121px;width:47px'></div></div></td><td>7.2s</td><td>935 / 756</td><td>$0.0189</td><td>ok</td></tr>
+<tr><td>editor: #1 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:102px;width:72px'></div></div></td><td>10.9s</td><td>911 / 1090</td><td>$0.0254</td><td>ok</td></tr>
+<tr><td>blog writer: #4</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:92px;width:82px'></div></div></td><td>12.4s</td><td>641 / 1027</td><td>$0.0231</td><td>ok</td></tr>
+<tr><td>editor: #2 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:126px;width:50px'></div></div></td><td>7.7s</td><td>869 / 805</td><td>$0.0196</td><td>ok</td></tr>
+<tr><td>instagram writer: #3 rewrite 1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:158px;width:25px'></div></div></td><td>3.8s</td><td>882 / 798</td><td>$0.0005</td><td>ok</td></tr>
+<tr><td>email writer: #5 rewrite 1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:168px;width:24px'></div></div></td><td>3.6s</td><td>1053 / 890</td><td>$0.0006</td><td>ok</td></tr>
+<tr><td>instagram writer: #2 rewrite 1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:176px;width:18px'></div></div></td><td>2.7s</td><td>905 / 624</td><td>$0.0004</td><td>ok</td></tr>
+<tr><td>editor: #2 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:194px;width:29px'></div></div></td><td>4.5s</td><td>868 / 399</td><td>$0.0115</td><td>ok</td></tr>
+<tr><td>editor: #5 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:192px;width:32px'></div></div></td><td>4.9s</td><td>926 / 482</td><td>$0.0133</td><td>ok</td></tr>
+<tr><td>editor: #3 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:184px;width:66px'></div></div></td><td>10.1s</td><td>877 / 980</td><td>$0.0231</td><td>ok</td></tr>
+<tr><td>editor: #4 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:174px;width:95px'></div></div></td><td>14.4s</td><td>1419 / 1633</td><td>$0.0383</td><td>ok</td></tr>
+<tr><td>instagram writer: #3 rewrite 2</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:250px;width:25px'></div></div></td><td>3.8s</td><td>917 / 970</td><td>$0.0006</td><td>ok</td></tr>
+<tr><td>blog writer: #4 rewrite 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:269px;width:53px'></div></div></td><td>8.0s</td><td>1638 / 1041</td><td>$0.0274</td><td>ok</td></tr>
+<tr><td>editor: #3 round 3</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:275px;width:49px'></div></div></td><td>7.4s</td><td>887 / 714</td><td>$0.0178</td><td>ok</td></tr>
+<tr><td>editor: #4 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:321px;width:79px'></div></div></td><td>12.0s</td><td>1411 / 1356</td><td>$0.0328</td><td>ok</td></tr>
+</table>
+<h2>Run 2026-11-28 17:11:35</h2><p>Total cost <b>$0.2668</b>. Wall time <b>50.8s</b>, but calls added up to 130.3s (the difference is time saved by running calls in parallel).</p>
+<table><tr><th>Call</th><th>Model</th><th>Timeline</th><th>Time</th><th>Tokens in / out</th><th>Cost</th><th>Status</th></tr>
+<tr><td>strategist: plan</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:0px;width:109px'></div></div></td><td>13.8s</td><td>735 / 1285</td><td>$0.0286</td><td>ok</td></tr>
+<tr><td>instagram writer: #1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:109px;width:29px'></div></div></td><td>3.7s</td><td>631 / 894</td><td>$0.0005</td><td>ok</td></tr>
+<tr><td>email writer: #5</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:109px;width:31px'></div></div></td><td>3.9s</td><td>674 / 730</td><td>$0.0004</td><td>ok</td></tr>
+<tr><td>instagram writer: #3</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:109px;width:36px'></div></div></td><td>4.5s</td><td>598 / 757</td><td>$0.0004</td><td>ok</td></tr>
+<tr><td>instagram writer: #2</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:109px;width:37px'></div></div></td><td>4.7s</td><td>586 / 1091</td><td>$0.0006</td><td>ok</td></tr>
+<tr><td>editor: #1 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:138px;width:50px'></div></div></td><td>6.3s</td><td>917 / 619</td><td>$0.0160</td><td>ok</td></tr>
+<tr><td>blog writer: #4</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:109px;width:89px'></div></div></td><td>11.3s</td><td>689 / 896</td><td>$0.0207</td><td>ok</td></tr>
+<tr><td>editor: #5 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:140px;width:60px'></div></div></td><td>7.6s</td><td>1017 / 836</td><td>$0.0208</td><td>ok</td></tr>
+<tr><td>editor: #3 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:145px;width:65px'></div></div></td><td>8.2s</td><td>938 / 868</td><td>$0.0211</td><td>ok</td></tr>
+<tr><td>editor: #2 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:146px;width:65px'></div></div></td><td>8.2s</td><td>942 / 945</td><td>$0.0227</td><td>ok</td></tr>
+<tr><td>email writer: #5 rewrite 1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:199px;width:23px'></div></div></td><td>2.9s</td><td>1130 / 751</td><td>$0.0005</td><td>ok</td></tr>
+<tr><td>instagram writer: #3 rewrite 1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:210px;width:31px'></div></div></td><td>3.9s</td><td>953 / 1037</td><td>$0.0006</td><td>ok</td></tr>
+<tr><td>instagram writer: #2 rewrite 1</td><td>claude-haiku-5-5</td><td><div class='track'><div class='bar ok' style='left:211px;width:32px'></div></div></td><td>4.1s</td><td>981 / 934</td><td>$0.0006</td><td>ok</td></tr>
+<tr><td>editor: #5 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:222px;width:41px'></div></div></td><td>5.2s</td><td>1011 / 540</td><td>$0.0148</td><td>ok</td></tr>
+<tr><td>editor: #4 round 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:198px;width:95px'></div></div></td><td>12.1s</td><td>1427 / 1395</td><td>$0.0336</td><td>ok</td></tr>
+<tr><td>editor: #2 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:243px;width:62px'></div></div></td><td>7.8s</td><td>923 / 818</td><td>$0.0201</td><td>ok</td></tr>
+<tr><td>editor: #3 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:240px;width:66px'></div></div></td><td>8.4s</td><td>952 / 871</td><td>$0.0212</td><td>ok</td></tr>
+<tr><td>blog writer: #4 rewrite 1</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:294px;width:41px'></div></div></td><td>5.3s</td><td>1533 / 727</td><td>$0.0207</td><td>ok</td></tr>
+<tr><td>editor: #4 round 2</td><td>claude-opus-5-5</td><td><div class='track'><div class='bar ok' style='left:335px;width:65px'></div></div></td><td>8.2s</td><td>1428 / 856</td><td>$0.0228</td><td>ok</td></tr>
+</table>
+</body></html>
